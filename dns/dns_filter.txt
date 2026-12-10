@@ -1,6 +1,6 @@
 # div, Bing, Copilot, ko-fi, MySpace
 #
-# Last modified: 28.11.2026 15:29
+# Last modified: 10.12.2026 13:03
 
 0.0.0.0 ad.com
 0.0.0.0 ad.doubleclick.net
@@ -119,6 +119,12 @@
 # ko-fi
 0.0.0.0 ko-fi.com
 0.0.0.0 *.ko-fi.com
+
+# Meta AI
+0.0.0.0 meta.ai
+0.0.0.0 ai.meta.com
+0.0.0.0 dev.meta.ai
+0.0.0.0 research.meta.ai
 
 # MySpace
 0.0.0.0 a1-images.myspacecdn.com
