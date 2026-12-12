@@ -1,4 +1,4 @@
-# Last modified: 09.12.2026
+# Last modified: 12.12.2026 14:34
 
 # Samsung TV - Tizen OS  (Samsung-operated ACR)
 0.0.0.0 acr-us-prd.samsungcloud.tv
