@@ -1,4 +1,4 @@
-# Last modified: 12.12.2026 14:29
+# Last modified: 12.12.2026 14:33
 
 0.0.0.0 ad.com
 0.0.0.0 ad.doubleclick.net
@@ -113,6 +113,11 @@
 0.0.0.0 sydney.bing.com
 0.0.0.0 edgeservices.bing.com
 0.0.0.0 copilot.bing.com
+
+# Grok AI
+grok.com
+x.ai
+api.x.ai
 
 # ko-fi
 0.0.0.0 ko-fi.com
