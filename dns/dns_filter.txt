@@ -1,6 +1,4 @@
-# div, Bing, Copilot, ko-fi, MySpace
-#
-# Last modified: 10.12.2026 13:03
+# Last modified: 12.12.2026 14:29
 
 0.0.0.0 ad.com
 0.0.0.0 ad.doubleclick.net
@@ -43,6 +41,7 @@
 0.0.0.0 googlesyndication.com
 0.0.0.0 hdfilme.tv
 0.0.0.0 hentaihaven.xxx
+0.0.0.0 hidden.com
 0.0.0.0 keygens.nl
 0.0.0.0 kino-streamz.com
 0.0.0.0 kinoger.com
@@ -101,7 +100,6 @@
 0.0.0.0 youjizz.com
 0.0.0.0 youporn.com
 0.0.0.0 youporngay.com
-0.0.0.0 hidden.com
 
 # Bing.com
 0.0.0.0 bing.com
