@@ -1,6 +1,4 @@
-# Clubhouse, DateMeme, Dating sites, Grok AI, LinkedIn, Meta AI, MyDirtyHobby, Pinterest, Snapchat, Threads, Tumblr, TikTok Clone, Twitch, Twitter
-#
-# Last modified: 09.12.2026
+# Last modified: 12.12.2026 14:30
 
 # Clubhouse
 0.0.0.0 joinclubhouse.com
@@ -49,11 +47,6 @@
 0.0.0.0 sniffies.com
 0.0.0.0 tinder.com
 0.0.0.0 weareher.com
-
-# Grok AI
-grok.com
-x.ai
-api.x.ai
 
 # LinkedIn
 0.0.0.0 about.linkedin.com
@@ -378,10 +371,6 @@ api.x.ai
 0.0.0.0 zh-tw.help.linkedin.com
 0.0.0.0 zm.linkedin.com
 0.0.0.0 zw.linkedin.com
-
-# Meta AI
-meta.ai
-www.meta.ai
 
 # MyDirtyHobby
 mdh.to
